@@ -9,3 +9,8 @@ Este repositório foi criado para a atividade prática da disciplina de Integra�
 
 - README com mini bio
 - Script simples em Python
+
+- ## Como executar
+
+Instale Python e rode:
+python hello.py
